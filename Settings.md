@@ -77,6 +77,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 
 ### Minimum OP Override Lvl (`minOperatorOverrideLevel`)
 *Default: `4`*
+
 *Range: `-1` to `4`*
 
 > This setting controls what operator level a player must have in order to override the grave protection for other players' graves.
