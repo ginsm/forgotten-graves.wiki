@@ -74,6 +74,29 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
  
 
+### Max Item Decay Percent
+*JSON Tag: `maxDecayPercent`*
+
+*Default: `0` (0 = disabled)*
+
+*Range: `0` to `100`*
+
+> This represents the max amount of durability (percentage-wise) an item can 'decay' when a grave decays. I've found `80` to be a good value for this setting.
+>
+> [ More Info ]
+> 
+> Each time that a grave decays this feature will attempt to damage your items. The more damaged an item is the quicker it will decay in the grave (and vice versa, less damage items decay slower).
+>
+> There is a 35% chance of an item decaying normally. This can be reduced by the unbreaking enchantment:
+>
+> Unbreaking I: 26.25% chance
+> 
+> Unbreaking II: 17.5% chance
+> 
+> Unbreaking III: 8.75% chance
+
+ 
+
 ## Server Settings
 
 These settings cannot be handled by the client and are only meant to be set by server administrators. I would recommend checking out the [Commands](https://github.com/ginsm/forgotten-graves/wiki/Commands) page as well. There are a few commands that will help you manage the server settings without the need for a server restart; and even entirely from within the game itself (if you have [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) installed on the client).
