@@ -83,9 +83,13 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
 > This represents the max amount of durability (percentage-wise) an item can 'decay' when a grave decays. I've found `80` to be a good value for this setting.
 >
-> [ More Info ]
+> [ Decay Percent ]
 > 
-> Each time that a grave decays this feature will attempt to damage your items. The more damaged an item is the quicker it will decay in the grave (and vice versa, less damage items decay slower).
+> Each time a grave decays this feature will attempt to damage your items. The more damaged an item is the quicker it will decay in the grave; and vice versa, less damaged items decay slower.
+>
+> Decay can be represented as such: `maxDecayPercent * itemDamagePercent`. Given a `maxDecayPercent` of `80` an item with `4%` damage would only decay by `3.2%`. But an item with `60%` damage would decay by `48%`.
+>
+> [ Decay Chance ]
 >
 > There is a 35% chance of an item decaying normally. This can be reduced by the unbreaking enchantment:
 >
