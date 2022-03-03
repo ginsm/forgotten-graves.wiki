@@ -74,6 +74,8 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
  
 
+## Item Decay Settings
+
 ### Max Item Decay Percent
 *JSON Tag: `maxDecayPercent`*
 
@@ -98,6 +100,15 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 > Unbreaking II: 17.5% chance
 > 
 > Unbreaking III: 8.75% chance
+
+ 
+
+### Item Decay Breaks Items
+*JSON Tag: `itemDecayBreaksItems`*
+
+*Default: `false`*
+
+> This setting causes items to break from the item decay process when enabled. Otherwise the items will stop decaying at `1` durability and never break.
 
  
 
