@@ -1,11 +1,11 @@
-Welcome to the settings portion of the wiki. Below are a list of the settings, their JSON tag (used for [Client Side Options](#client-side-options)), and their respective descriptions.
+Welcome to the settings portion of the wiki. Below are a list of the settings, their tag (used for [Client Side Options](#client-side-options)), and their respective descriptions.
 
  
 
 ## Main Settings
 
 ### Enable Graves
-*JSON Tag: `enableGraves`*
+*Tag: `enableGraves`*
 
 *Default: `true`*
 
@@ -14,7 +14,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Send Grave Coordinates
-*JSON Tag: `sendGraveCoordinates`*
+*Tag: `sendGraveCoordinates`*
 
 *Default: `true`*
 
@@ -23,7 +23,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Grave Retrieval Type
-*JSON Tag: `retrievalType`*
+*Tag: `retrievalType`*
 
 *Default: `ON_BOTH`*
 
@@ -38,7 +38,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Grave Drop Type
-*JSON Tag: `dropType`*
+*Tag: `dropType`*
 
 *Default: `PUT_IN_INVENTORY`*
 
@@ -51,7 +51,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### XP Storage Type
-*JSON Tag: `expStorageType`*
+*Tag: `expStorageType`*
 
 *Default: `STORE_ALL_XP`*
 
@@ -66,7 +66,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Max Custom XP Level
-*JSON Tag: `maxCustomXPLevel`*
+*Tag: `maxCustomXPLevel`*
 
 *Default: `30`*
 
@@ -77,7 +77,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 ## Item Decay Settings
 
 ### Max Item Decay Percent
-*JSON Tag: `maxDecayPercent`*
+*Tag: `maxDecayPercent`*
 
 *Default: `0` (0 = disabled)*
 
@@ -104,7 +104,7 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Item Decay Breaks Items
-*JSON Tag: `itemDecayBreaksItems`*
+*Tag: `itemDecayBreaksItems`*
 
 *Default: `false`*
 
@@ -119,7 +119,7 @@ These settings cannot be handled by the client and are only meant to be set by s
  
 
 ### Enable Grave Robbing
-*JSON Tag: `enableGraveRobbing`*
+*Tag: `enableGraveRobbing`*
 
 *Default: `false`*
 
@@ -128,7 +128,7 @@ These settings cannot be handled by the client and are only meant to be set by s
  
 
 ### Minimum OP Override Lvl
-*JSON Tag: `minOperatorOverrideLevel`*
+*Tag: `minOperatorOverrideLevel`*
 
 *Default: `4`*
 
@@ -143,18 +143,17 @@ These settings cannot be handled by the client and are only meant to be set by s
  
 
 ### Client Side Options
-*JSON Tag: `clientSideOptions`*
+*Tag: `clientsideOptions`*
 
-*Default: `""`*
+*Default: `[]`*
 
 > By default all settings are handled by the server; this means that any client settings will be ignored entirely. This setting allows you to specify which of the main settings should be handled by the client instead of the server.
 >
-> This setting expects a comma-separated list of JSON tags for each setting that you would like the client to handle. For example, if you would like each user to be able to set whether forgotten graves is enabled and if they receive a message containing coordinates, you would input this into the text field:
+> This setting expects an array of tags for each setting that you would like the client to handle. For example, if you would like each user to be able to set whether forgotten graves is enabled and if they receive a message containing coordinates:
 >
-> `enableGraves,sendGraveCoordinates`
+> `["enableGraves","sendGraveCoordinates"]`
 >
 > If you would like to let your players change the drop type as well, you would simply add it to the list:
 >
-> `enableGraves,sendGraveCoordinates,dropType`
-
+> `["enableGraves","sendGraveCoordinates","dropType"]`
  
