@@ -1,5 +1,5 @@
 ## Generation & Retrieval
-Upon dying, a grave will be generated where you died containing your inventory and experience; this includes [compatible mod](https://github.com/ginsm/forgotten-graves/wiki/Compatibility) inventories. And upon retrieving the grave, depending on your [retrieval type](), the items may be auto-equipped or will simply be dropped. 
+Upon dying, a grave will be generated where you died containing your inventory and experience; this includes [compatible mod](https://github.com/ginsm/forgotten-graves/wiki/Compatibility) inventories. And upon retrieving the grave, depending on your [retrieval type](https://github.com/ginsm/forgotten-graves/wiki/Config#retrieval-type), the items may be auto-equipped or will simply be dropped. 
 
 Please note that some mod inventories do not auto-equip; check the [compatibility](https://github.com/ginsm/forgotten-graves/wiki/Compatibility) page for more information about specific mods. Here are answers to a few other questions you might have:
 
