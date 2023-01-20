@@ -1,3 +1,5 @@
+*This page is outdated and will be updated shortly.*
+
 Welcome to the commands portion of the wiki. Below are a list of the commands and their respective descriptions.
 
  

@@ -1,11 +1,11 @@
-Welcome to the settings portion of the wiki. Below are a list of the settings, their tag (used for [Client Side Options](#client-side-options)), and their respective descriptions.
+Welcome to the configuration portion of the wiki. Below are a list of the configuration options, their JSON name (used by [Client Side Options](#client-options)), and their respective descriptions.
 
  
 
 ## Main Settings
 
 ### Enable Graves
-*Tag: `enableGraves`*
+*JSON Name: `graves`*
 
 *Default: `true`*
 
@@ -13,8 +13,8 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
  
 
-### Send Grave Coordinates
-*Tag: `sendGraveCoordinates`*
+### Grave Coordinates
+*JSON Name: `graveCoordinates`*
 
 *Default: `true`*
 
@@ -23,50 +23,50 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
  
 
 ### Grave Retrieval Type
-*Tag: `retrievalType`*
+*JSON Name: `retrievalType`*
 
-*Default: `ON_BOTH`*
+*Default: `BOTH`*
 
 > This controls the way that graves can be retrieved. There are 3 options:
 > 
-> `ON_BREAK` - Graves must be broken as if you were breaking a block.
+> `BREAK` - Graves must be broken as if you were breaking a block.
 >
-> `ON_USE` - Graves must be retrieved by right-clicking them.
+> `USE` - Graves must be retrieved by right-clicking them.
 >
-> `ON_BOTH` - Graves can be retrieved by either breaking or right clicking them.
+> `BOTH` - Graves can be retrieved by either breaking or right-clicking them.
 
  
 
 ### Grave Drop Type
-*Tag: `dropType`*
+*JSON Name: `dropType`*
 
-*Default: `PUT_IN_INVENTORY`*
+*Default: `INVENTORY`*
 
 > This controls the way that items are returned upon retrieval. There are 2 options:
 >
-> `PUT_IN_INVENTORY` - Items will be put back into the inventory, in the same slots as when you originally died, with the exception of Curse of Binding items.
+> `INVENTORY` - Items will be put back into the inventory, in the same slots as when you originally died, except for Curse of Binding items.
 > 
-> `DROP_ITEMS` - Items will be dropped on the ground, similar to vanilla behavior.
+> `DROP` - Items will be dropped on the ground, similar to vanilla behavior.
 
  
 
 ### XP Storage Type
-*Tag: `expStorageType`*
+*JSON Name: `expStorageType`*
 
-*Default: `STORE_ALL_XP`*
+*Default: `ALL`*
 
 > This controls how much experience is stored inside of graves. There are 3 options:
 > 
-> `STORE_ALL_XP` - All experience levels and points will be stored.
+> `ALL` - All experience levels and points will be stored.
 >
-> `STORE_DEFAULT_XP` - The vanilla equation for dropping experience will be used.
+> `DEFAULT` - The vanilla equation for dropping experience will be used.
 >
-> `STORE_CUSTOM_XP` - This option will store XP using the vanilla equation (`7 * level`) up to a given custom level (see [Max Custom XP Level](#max-custom-xp-level)).
+> `CUSTOM` - This option will store XP using the vanilla equation (`7 * level`) up to a given custom level (see [Max Custom XP Level](#max-custom-xp-level)).
 
  
 
 ### Max Custom XP Level
-*Tag: `maxCustomXPLevel`*
+*JSON Name: `maxCustomXPLevel`*
 
 *Default: `30`*
 
@@ -74,22 +74,49 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
  
 
+## Floating Settings
+
+### Float in Air
+*JSON Name: `floatInAir`*
+
+*Default: `false`*
+
+> Determines whether a grave should float in the air or "sink" down to the first block below it that is not air.
+
+ 
+### Float in Water
+*JSON Name: `floatInWater`*
+
+*Default: `false`*
+
+> Determines whether a grave should float in water or "sink" down to the first block below it that is not water.
+
+ 
+### Float in Lava
+*JSON Name: `floatInLava`*
+
+*Default: `true`*
+
+> Determines whether a grave should float in lava or "sink" down to the first block below it that is not lava.
+
+ 
+
 ## Item Decay Settings
 
-### Max Item Decay Percent
-*Tag: `maxDecayPercent`*
+### Item Decay Modifier
+*JSON Name: `decayModifier`*
 
 *Default: `0` (0 = disabled)*
 
 *Range: `0` to `100`*
 
-> This represents the max amount of durability (percentage-wise) an item can 'decay' when a grave decays. I've found `80` to be a good value for this setting.
+> This represents the amount of durability (percentage-wise) an item can 'decay' when a grave decays. I've found `80` to be a good value for this setting.
 >
 > [ Decay Percent ]
 > 
 > Each time a grave decays this feature will attempt to damage your items. The more damaged an item is the quicker it will decay in the grave; and vice versa, less damaged items decay slower.
 >
-> Decay can be represented as such: `maxDecayPercent * itemDamagePercent`. Given a `maxDecayPercent` of `80` an item with `4%` damage would only decay by `3.2%`. But an item with `60%` damage would decay by `48%`.
+> Decay can be represented as such: `decayModifier * itemDamagePercent`. Given a `decayModifier` of `80` an item with `4%` damage would only decay by `3.2%`. But an item with `60%` damage would decay by `48%`.
 >
 > [ Decay Chance ]
 >
@@ -103,12 +130,12 @@ Welcome to the settings portion of the wiki. Below are a list of the settings, t
 
  
 
-### Item Decay Breaks Items
-*Tag: `itemDecayBreaksItems`*
+### Decay Breaks Items
+*JSON Name: `decayBreaksItems`*
 
 *Default: `false`*
 
-> This setting causes items to break from the item decay process when enabled. Otherwise the items will stop decaying at `1` durability and never break.
+> This setting causes items to break from the item decay process when enabled. Otherwise, the items will stop decaying at `1` durability and never break.
 
  
 
@@ -119,16 +146,16 @@ These settings cannot be handled by the client and are only meant to be set by s
  
 
 ### Enable Grave Robbing
-*Tag: `enableGraveRobbing`*
+*JSON Name: `graveRobbing`*
 
 *Default: `false`*
 
-> This toggles whether players can steal other player's graves.
+> This toggles whether players can steal another player's grave.
 
  
 
-### Minimum OP Override Lvl
-*Tag: `minOperatorOverrideLevel`*
+### OP Override Level
+*JSON Name: `OPOverrideLevel`*
 
 *Default: `4`*
 
@@ -142,12 +169,12 @@ These settings cannot be handled by the client and are only meant to be set by s
 
  
 
-### Client Side Options
-*Tag: `clientsideOptions`*
+### Client Options
+*JSON Name: `clientOptions`*
 
 *Default: `[]`*
 
-> By default all settings are handled by the server; this means that any client settings will be ignored entirely. This setting allows you to specify which of the main settings should be handled by the client instead of the server.
+> By default, all settings are handled by the server; this means that any client settings will be ignored entirely. This setting allows you to specify which of the main settings should be handled by the client instead of the server.
 >
 > This setting expects an array of tags for each setting that you would like the client to handle. For example, if you would like each user to be able to set whether forgotten graves is enabled and if they receive a message containing coordinates:
 >
