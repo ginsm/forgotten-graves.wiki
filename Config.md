@@ -1,6 +1,4 @@
-Welcome to the configuration portion of the wiki. Below are a list of the configuration options, their JSON name (used by [Client Side Options](#client-options)), and their respective descriptions.
-
- 
+This page covers the configuration options, their JSON name (used in `forgottegraves.json` and by the [Client Options](#client-options)), and their respective descriptions.
 
 ## Main Settings
 

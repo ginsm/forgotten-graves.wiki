@@ -1,25 +1,53 @@
-*This page is outdated and will be updated shortly.*
+## Config Commands
 
-Welcome to the commands portion of the wiki. Below are a list of the commands and their respective descriptions.
+### Reload Config
 
- 
+> The reload command is meant to be used after you have modified the `forgottengraves.json` file. It will reload the file and its new changes into memory.
 
-## Commands
+**Client:** `/graves config reload`
 
-### `graves config reload`
-
-> This is used when you update your client's config file directly. It will reload the config into memory (from the file).
+**Server:** `/graves server config reload`
 
  
 
-## OP Commands
+### Reset Config
+> The reset command will reset the config to its default values.
 
-*These commands require you to be an operator.*
+**Client:** `/graves config reset`
 
-### `graves config server reload`
+**Server:** `/graves server config reset`
 
-> This is used when you update your server's config file directly. It will reload the config into memory (from the file).
+ 
 
-### `graves config server set`
+### Set Config
+> The set command allows you to set the different config options on either the client or server from the chat. In order to set it on the server, you will need operator privileges.
+> 
 
-> This sets the server config to the issuing user's config. This allows you to set the server config whilst in game.
+> #### Example
+> Here's an example of setting "Enable Graves" to "false":
+> 
+> /graves config set graves false
+> 
+> After "set" you must provide the JSON name of the config option and then the desired value.
+
+> #### Client Options
+> This convention does change for one option though: "Client Options". In order to add or remove a client option, the format will look like such:
+> 
+> /graves config set clientOptions add graves
+> 
+> This will add "graves" to the Client Options list. If you want to remove "graves" afterwards, simply substitute "add" with "remove":
+> 
+> /graves config set clientOptions remove graves
+
+**Client:** `/graves config set <option> <value|add|remove> [option]`
+
+**Server:** `/graves server config set <option> <value|add|remove> [option]`
+
+ 
+
+### Sync Config (Server Only)
+**Requires: Operator**
+
+> The sync command will cause the issuer's config to replace the server's config.
+
+**Server:** `/graves server config sync`
