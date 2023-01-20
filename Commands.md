@@ -23,14 +23,14 @@
 > The set command allows you to set the different config options on either the client or server from the chat. In order to set it on the server, you will need operator privileges.
 > 
 
-> #### Example
+#### Example
 > Here's an example of setting "Enable Graves" to "false":
 > 
 > /graves config set graves false
 > 
 > After "set" you must provide the JSON name of the config option and then the desired value.
 
-> #### Client Options
+#### Client Options
 > This convention does change for one option though: "Client Options". In order to add or remove a client option, the format will look like such:
 > 
 > /graves config set clientOptions add graves
