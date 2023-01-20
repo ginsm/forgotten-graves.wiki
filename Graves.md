@@ -48,7 +48,7 @@ If you would like to prevent decay, you can right-click on a grave with Honeycom
 You can remove the effect of the Honeycomb by right-clicking the grave with a shovel. Breaking the grave **will not** remove the Honeycomb effect.
 
  
-### Items
+### Item Decay
 By default, items do not decay when the grave decays. You can enable this functionality by adjusting the [Item Decay Modifier](https://github.com/ginsm/forgotten-graves/wiki/Config#item-decay-modifier) config option (a higher decay modifier value will result in quicker decaying). If you would like items to be able to be destroyed from decay you will want to adjust the [Decay Breaks Items](https://github.com/ginsm/forgotten-graves/wiki/Config#decay-breaks-items) config option as well.
 
  
