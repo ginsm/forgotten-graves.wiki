@@ -21,7 +21,6 @@
 
 ### Set Config
 > The set command allows you to set the different config options on either the client or server from the chat. In order to set it on the server, you will need operator privileges.
-> 
 
 #### Example
 > Here's an example of setting "Enable Graves" to "false":
@@ -42,6 +41,8 @@
 **Client:** `/graves config set <option> <value|add|remove> [option]`
 
 **Server:** `/graves server config set <option> <value|add|remove> [option]`
+
+*Note: If none of this makes sense, either edit the `forgottengraves.json` file or use Mod Menu.*
 
  
 
