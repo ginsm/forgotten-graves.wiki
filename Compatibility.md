@@ -22,11 +22,9 @@ This page covers which mods are compatible with Forgotten Graves (and which aren
 ### Trinkets
 Trinkets should be compatible without the need to do anything on your end. However, if you add or remove trinket mods, the auto-equip feature will be disabled for any graves that were generated previously.
 
- 
 ### BackSlot
 BackSlot should be compatible without the need to do anything on your end. However, there is no auto-equip functionality implemented yet. Items will always return to your vanilla inventory.
 
- 
 ### Inventorio
 Inventorio should be compatible without the need to do anything on your end.
 
