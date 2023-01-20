@@ -41,13 +41,11 @@ Graves decay over a period of time randomly. There are four stages of decay, as 
 ### Removing Decay
 You can remove a single stage of decay by right-clicking on the grave with a shovel in hand. The shovel will receive 1 point of damage, depending on the shovel's unbreaking level and whether you're in creative mode or not.
 
- 
 ### Preventing Decay
 If you would like to prevent decay, you can right-click on a grave with Honeycomb in hand. It will use one stack of the Honeycomb and the grave will no longer decay.
 
 You can remove the effect of the Honeycomb by right-clicking the grave with a shovel. Breaking the grave **will not** remove the Honeycomb effect.
 
- 
 ### Item Decay
 By default, items do not decay when the grave decays. You can enable this functionality by adjusting the [Item Decay Modifier](https://github.com/ginsm/forgotten-graves/wiki/Config#item-decay-modifier) config option (a higher decay modifier value will result in quicker decaying). If you would like items to be able to be destroyed from decay you will want to adjust the [Decay Breaks Items](https://github.com/ginsm/forgotten-graves/wiki/Config#decay-breaks-items) config option as well.
 
