@@ -25,7 +25,7 @@ A grave can be crafted using the following recipe:
 
 You can do a few things with crafted graves that cannot be done with generated graves, such as [naming](https://github.com/ginsm/forgotten-graves/wiki/Graves#naming) them, setting [custom heads](https://github.com/ginsm/forgotten-graves/wiki/Graves#custom-heads), and picking them up after breaking them.
 
-If you would like craft a more decayed grave, add a vine to the crafting recipe for each stage. For example, a weathered grave recipe would be a piece of dirt, cobblestone, and 2 vines.
+If you would like craft a more decayed grave, put the grave in the crafting table and a vine for each stage. For example, a weathered grave would be a grave and 2 vines (in separate slots).
 
  
 
