@@ -43,7 +43,7 @@ You can remove a single stage of decay by right-clicking on the grave with a sho
 
  
 ### Preventing Decay
-----
+====
 If you would like to prevent decay, you can right-click on a grave with Honeycomb in hand. It will use one stack of the Honeycomb and the grave will no longer decay.
 
 You can remove the effect of the Honeycomb by right-clicking the grave with a shovel. Breaking the grave **will not** remove the Honeycomb effect.
