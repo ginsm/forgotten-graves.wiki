@@ -58,11 +58,11 @@ Crafted Graves can be named in an anvil at the cost of one experience level. The
 
  
 
-## Waterlogging
+## Water-logging
 
-Grave waterlogging functions the same as vanilla. This means that right-clicking a grave with a water bucket in hand or placing the grave in a water source will result in it being waterlogged.
+Grave water-logging functions the same as vanilla. This means that right-clicking a grave with a water bucket in hand or placing the grave in a water source will result in it being waterlogged.
 
  
 
 ## Explosion
-Graves cannot be destroyed by explosions. I may create a config option down the line that allows them to be destroyed in the future, but currently it's not possible.
+Graves cannot be destroyed by explosions. I may create a config option down the road that allows them to be destroyed, but currently it's not possible.
