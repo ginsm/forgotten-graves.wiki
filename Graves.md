@@ -3,18 +3,19 @@ Upon dying, a grave will be generated where you died containing your inventory a
 
 Please note that some mod inventories do not auto-equip; check the [compatibility](https://github.com/ginsm/forgotten-graves/wiki/Compatibility) page for more information about specific mods. Here are answers to a few other questions you might have:
 
+
 ### Is it safe to remove/add mods?
 It is safe to remove or add compatible mods at any point in time. Any grave that was generated while a mod was installed will merge said mod's items into the vanilla inventory or drop them on the ground (depending on inventory space).
 
-
+ 
 ### How does retrieval type "INVENTORY" work?
 It will automatically set your inventory to what it was when the grave was generated and then add the items you had on you while retrieving the grave back into your vanilla inventory or drop them on the ground (depending on inventory space).
 
-
+ 
 ### What if I die outside the world boundaries?
 If you die outside the world boundaries, your grave will be placed within the world boundaries. For example, if you die below -64 in the Overworld your grave will generate 7 blocks higher than -64 (-57). And if you die above 320 in the Overworld your grave will generate at 318.
 
-
+ 
 ### Why does my grave "sink" when I die in the air or water?
 Graves can be configured to sink in Air, Water, and Lava whilst generating. "Sinking" just means that if you die in any of these mediums the grave will generate on top of the first solid block below where you died. By default, graves only sink in Air and Water but float in Lava. If you'd like to change this functionality, change the [Floating](https://github.com/ginsm/forgotten-graves/wiki/Config#floating-settings) config options.
 
