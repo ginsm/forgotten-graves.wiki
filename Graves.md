@@ -3,7 +3,6 @@ Upon dying, a grave will be generated where you died containing your inventory a
 
 Please note that some mod inventories do not auto-equip; check the [compatibility](https://github.com/ginsm/forgotten-graves/wiki/Compatibility) page for more information about specific mods. Here are answers to a few other questions you might have:
 
- 
 ### FAQ
 #### Is it safe to remove/add mods?
 It is safe to remove or add compatible mods at any point in time. Any grave that was generated while a mod was installed will merge said mod's items into the vanilla inventory or drop them on the ground (depending on inventory space).
