@@ -25,8 +25,6 @@ A grave can be crafted using the following recipe:
 
 You can do a few things with crafted graves that cannot be done with generated graves, such as [naming](https://github.com/ginsm/forgotten-graves/wiki/Graves#naming) them, setting [custom heads](https://github.com/ginsm/forgotten-graves/wiki/Graves#custom-heads), and picking them up after breaking them.
 
-If you would like craft a more decayed grave, put the grave in the crafting table and a vine for each stage. For example, a weathered grave would be a grave and 2 vines (in separate slots).
-
  
 
 ## Decay
@@ -35,11 +33,14 @@ Graves decay over a period of time randomly. There are four stages of decay, as 
 
 ![](images/decay.png)
 
+### Add Decay
+You can add a single stage of decay to a crafted grave by right-clicking on the grave with a vine in hand.
+
 ### Removing Decay
 You can remove a single stage of decay by right-clicking on the grave with a shovel in hand. The shovel will receive 1 point of damage, depending on the shovel's unbreaking level and whether you're in creative mode or not.
 
 ### Preventing Decay
-If you would like to prevent decay, you can right-click on a grave with Honeycomb in hand. It will use one stack of the Honeycomb and the grave will no longer decay.
+If you would like to prevent decay, you can right-click on a grave with Honeycomb in hand. The grave will no longer decay.
 
 You can remove the effect of the Honeycomb by right-clicking the grave with a shovel or by breaking the grave (if 
 it's crafted).
