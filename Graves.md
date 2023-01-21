@@ -34,7 +34,7 @@ Graves decay over a period of time randomly. There are four stages of decay, as 
 ![](images/decay.png)
 
 ### Add Decay
-You can add a single stage of decay to a crafted grave by right-clicking on the grave with a vine in hand.
+You can add a single stage of decay to a crafted grave by right-clicking on the grave with a vine or mushroom in hand.
 
 ### Removing Decay
 You can remove a single stage of decay by right-clicking on the grave with a shovel in hand. The shovel will receive 1 point of damage, depending on the shovel's unbreaking level and whether you're in creative mode or not.
