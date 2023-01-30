@@ -143,7 +143,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 
  
 
-### Enable Grave Robbing
+### Grave Robbing
 *JSON Name: `graveRobbing`*
 
 *Default: `false`*
@@ -161,7 +161,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 
 > This setting controls what operator level a player must have in order to override the grave protection for other players' graves.
 > 
-> Be careful, as setting this to `0` is effectively the same thing as having [Grave Robbing](#enable-grave-robbing) enabled.
+> Be careful, as setting this to `0` is effectively the same thing as having [Grave Robbing](#grave-robbing) enabled.
 >
 > You can disable this completely by setting the value to `-1`.
 

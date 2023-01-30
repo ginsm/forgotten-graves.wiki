@@ -27,6 +27,12 @@ You can do a few things with crafted graves that cannot be done with generated g
 
  
 
+## Grave Access
+
+By default, graves can only be accessed by the person who owns the grave and people who are operators. This can be changed further using the [OP Override Level](https://github.com/ginsm/forgotten-graves/wiki/Config#op-override-level) and [Grave Robbing](https://github.com/ginsm/forgotten-graves/wiki/Config#grave-robbing) configuration options.
+
+ 
+
 ## Decay
 
 Graves decay over a period of time randomly. There are four stages of decay, as shown here, from left to right:
