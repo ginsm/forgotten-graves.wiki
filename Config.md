@@ -59,7 +59,7 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 >
 > `DEFAULT` - The vanilla equation for dropping experience will be used.
 >
-> `CUSTOM` - This option will store XP using the vanilla equation (`7 * level`) up to a given custom level (see [Max Custom XP Level](#max-custom-xp-level)).
+> `CUSTOM` - This option will store all XP up until the set custom level (see [Max Custom XP Level](#max-custom-xp-level)).
 
  
 
