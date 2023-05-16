@@ -11,7 +11,7 @@ This page covers which mods are compatible with Forgotten Graves (and which aren
 ### Tweaks Necessary
 - [Collector's Album](#collectors-album)
 
-### Incompatible Mods#incompatible-mods
+### Incompatible Mods
 - [Companion (Backpacks)](#companion--backpacks-)
 
 
