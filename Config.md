@@ -157,6 +157,8 @@ These settings cannot be handled by the client and are only meant to be set by s
 
 *Default: `15`*
 
+*Range: `0` to `40`*
+
 > This changes how many graves are backed up in storage; when the amount back up graves exceed this amount, the oldest grave backup is removed from storage.
 
  
