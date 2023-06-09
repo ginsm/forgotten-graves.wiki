@@ -16,7 +16,7 @@
 >
 > If you want to restore the contents of the grave to another player, you can do so by specifying a `recipient`. In addition, more information about a grave can be seen by hovering over the coordinates of the grave in the chat.
 >
-> Note, by default, the delete button only deletes the backup of the grave and does not remove the grave from the world. If you would like that functionality, you can do so by enabling `destructiveDeleteCommand` in the config.
+> Note, by default, the delete button only deletes the backup of the grave and does not remove the grave from the world. If you would like it to destroy the grave as well, set `destructiveDeleteCommand` to `true` in the config.
 
  
 

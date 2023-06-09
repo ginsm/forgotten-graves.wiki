@@ -57,9 +57,11 @@ By default, items do not decay when the grave decays. You can enable this functi
  
 
 ## Grave Backups
-Graves backups are stored on the server and persist regardless of the grave being retrieved or not. You can read about the commands to access this functionality [here](https://github.com/ginsm/forgotten-graves/wiki/Commands#grave-backup-commands) and config options [here](https://github.com/ginsm/forgotten-graves/wiki/Config#stored-graves-amount).
+Graves backups are stored on the server and are accessible even if the grave has already been claimed. You can read about the commands to access this functionality [here](https://github.com/ginsm/forgotten-graves/wiki/Commands#grave-backup-commands) and config options [here](https://github.com/ginsm/forgotten-graves/wiki/Config#stored-graves-amount).
 
-This is intended to allow admins to better manage the graves and enables them to find the graves in the world easily, restore them to players, and delete them (via the `destructiveDeleteCommand` option). In addition, regular players can now see a list of their own graves and coordinates as well.
+This is intended to allow admins to better manage graves. It enables them to find the graves in the world easily, restore them to players, and delete them (see the `destructiveDeleteCommand` option). In addition, regular players can now see a list of their own graves and coordinates as well.
+
+This functionality also acts as a fail-safe in case an issue occurs during grave placement or retrieval.
 
  
 

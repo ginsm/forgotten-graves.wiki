@@ -159,7 +159,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 
 *Range: `0` to `40`*
 
-> This changes how many graves are backed up in storage; when the amount back up graves exceed this amount, the oldest grave backup is removed from storage.
+> This changes how many graves are backed up; when the amount of backed up graves exceed this amount, the oldest grave backup is removed from storage.
 
  
 
