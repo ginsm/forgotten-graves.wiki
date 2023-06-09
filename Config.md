@@ -155,7 +155,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 ### Stored Graves Amount
 *JSON Name: `storedGravesAmount`*
 
-*Default: `15*
+*Default: `15`*
 
 > This changes how many graves are backed up in storage; when the amount back up graves exceed this amount, the oldest grave backup is removed from storage.
 
@@ -164,7 +164,7 @@ These settings cannot be handled by the client and are only meant to be set by s
 ### Destructive Delete
 *JSON Name: `destructiveDeleteCommand`*
 
-*Default: `false*
+*Default: `false`*
 
 > This changes how the delete command operates. When set to `false`, you can delete a grave from storage without it being removed from the world. When set to `true` it will delete the grave from storage *and* from the world.
 
