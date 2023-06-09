@@ -152,6 +152,15 @@ These settings cannot be handled by the client and are only meant to be set by s
 
  
 
+### Stored Graves Amount
+*JSON Name: `storedGravesAmount`*
+
+*Default: `15*
+
+> This changes how many graves are backed up in storage; when the amount back up graves exceed this amount, the oldest grave backup is removed from storage.
+
+ 
+
 ### OP Override Level
 *JSON Name: `OPOverrideLevel`*
 

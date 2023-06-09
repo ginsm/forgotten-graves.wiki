@@ -1,3 +1,30 @@
+## Grave Backup Commands
+
+### Players Command
+**Command**: `/graves players`
+> The players command (operator only) tells you which player has grave backups and how many each player has.
+
+ 
+
+### List Command
+**Command**: `/graves list [page] [player] [recipient]`
+> The list command is how you should interact with the grave backups. 
+> 
+> For non-operator players, the list command will simply show them any unclaimed graves they have in the world (color-coded by dimension).
+> 
+> For operators, they will see *all* backups for the specified `player` (or themselves, if no `player` was specified). In addition, it provides buttons to either restore the contents of the grave to the player (`[R]`) or delete (`[D]`) the grave backups.
+>
+> If you want to restore the contents of the grave to another player, you can do so by specifying a `recipient`. In addition, more information about a grave can be seen by hovering over the coordinates of the grave in the chat.
+>
+> Note, by default, the delete button only deletes the backup of the grave and does not remove the grave from the world. If you would like that functionality, you can do so by enabling `destructiveDeleteCommand` in the config.
+
+ 
+
+### Restore & Delete Command
+> Please use the list command to interact with the grave backups.
+
+ 
+
 ## Config Commands
 
 ### Set Config
