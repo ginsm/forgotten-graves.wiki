@@ -21,6 +21,9 @@
  
 
 ### Restore & Delete Command
+**Restore Command**: `/graves restore <player> <graveid> [recipient] [showlist]`
+
+**Delete Command**: `/graves delete <player> <graveid> [showlist] [recipient]`
 > Please use the list command to interact with the grave backups.
 
  
