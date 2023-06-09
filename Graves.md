@@ -56,6 +56,13 @@ By default, items do not decay when the grave decays. You can enable this functi
 
  
 
+## Grave Backups
+Graves backups are stored on the server and persist regardless of the grave being retrieved or not. You can read about the commands to access this functionality [here](https://github.com/ginsm/forgotten-graves/wiki/Commands#grave-backup-commands) and config options [here](https://github.com/ginsm/forgotten-graves/wiki/Config#stored-graves-amount).
+
+This is intended to allow admins to better manage the graves and enables them to find the graves in the world easily, restore them to players, and delete them (via the `destructiveDeleteCommand` option). In addition, regular players can now see a list of their own graves and coordinates as well.
+
+ 
+
 ## Custom Heads
 Crafted Graves can have any mob head or custom player skull added to it by right-clicking the grave with the head in hand.
 
