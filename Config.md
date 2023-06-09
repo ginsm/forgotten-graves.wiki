@@ -161,6 +161,15 @@ These settings cannot be handled by the client and are only meant to be set by s
 
  
 
+### Destructive Delete
+*JSON Name: `destructiveDeleteCommand`*
+
+*Default: `false*
+
+> This changes how the delete command operates. When set to `false`, you can delete a grave from storage without it being removed from the world. When set to `true` it will delete the grave from storage *and* from the world.
+
+ 
+
 ### OP Override Level
 *JSON Name: `OPOverrideLevel`*
 
