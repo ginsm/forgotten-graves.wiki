@@ -10,7 +10,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > This will prevent Forgotten Graves from placing graves. Your items and experience will be dropped as if Forgotten Graves was not installed.
 
  
-
 ### Grave Coordinates
 *JSON Name: `graveCoordinates`*
 
@@ -19,7 +18,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > This toggles whether a chat message should be sent to the user containing the coordinates of the placed grave.
 
  
-
 ### Grave Retrieval Type
 *JSON Name: `retrievalType`*
 
@@ -34,17 +32,24 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > `BOTH` - Graves can be retrieved by either breaking or right-clicking them.
 
  
-
 ### Grave Drop Type
 *JSON Name: `dropType`*
 
-*Default: `INVENTORY`*
+*Default: `EQUIP`*
 
 > This controls the way that items are returned upon retrieval. There are 2 options:
 >
-> `INVENTORY` - Items will be put back into the inventory, in the same slots as when you originally died, except for Curse of Binding items.
+> `EQUIP` - Items will be put back into the inventory, in the same slots as when you originally died, except for Curse of Binding items.
 > 
 > `DROP` - Items will be dropped on the ground, similar to vanilla behavior.
+
+ 
+### Sneak Swaps Drop Type
+*JSON Name: `sneakSwapsDropType`*
+
+*Default: `true`*
+
+> This setting causes sneaking to switch the drop type momentarily. For example, if your `dropType` is currently `EQUIP` and you sneak whilst retrieving a grave, the items will instead `DROP` on the ground.
 
  
 
@@ -64,7 +69,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > `NONE` - No experience will be stored.
 
  
-
 ### Percentage
 *JSON Name: `percentage`*
 
@@ -73,7 +77,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > This represents the percentage of experience that should be stored (it can range from 0-100); see Percentage Type.
 
  
-
 ### Percentage Type
 *JSON Name: `percentageType`*
 
@@ -86,7 +89,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > `POINTS`: This will multiply the total amount of experience you have by the `percentage`, i.e. if you have `3475` experience and `percentage` set to `50`, the grave will contain `1738` experience.
 
  
-
 ### Cap
 *JSON Name: `cap`*
 
@@ -95,7 +97,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > This represents the max amount of experience that can be stored in a grave; see Cap Type.
 
  
-
 ### Cap Type
 *JSON Name: `LEVELS`*
 
@@ -136,12 +137,19 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 
  
 
-## Item Decay Settings
+## Decay Settings
 
-### Item Decay Modifier
+### Decay Enabled
+*JSON Name: `decayEnabled`*
+
+*Default: `true`*
+
+> This setting toggles whether *natural* decay should be enabled; even when the setting is set to `false` you can still cause graves to decay with decay items.
+ 
+### Decay Modifier
 *JSON Name: `decayModifier`*
 
-*Default: `0` (0 = disabled)*
+*Default: `60` (0 = disabled)*
 
 *Range: `0` to `100`*
 
@@ -164,7 +172,6 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > Unbreaking III: 8.75% chance
 
  
-
 ### Decay Breaks Items
 *JSON Name: `decayBreaksItems`*
 
@@ -173,13 +180,24 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > This setting causes items to break from the item decay process when enabled. Otherwise, the items will stop decaying at `1` durability and never break.
 
  
+### Decay Robbing
+*JSON Name: `decayBreaksItems`*
+
+*Default: `FRESH`*
+
+> This setting allows you to set which stage of decay the graves need to be at before they can be robbed via `graveRobbing`. Here are the options, in order:
+> 
+> `FRESH`, `OLD`, `WEATHERED`, `FORGOTTEN`.
+>
+> For example, if the setting is set to `WEATHERED` and grave robbing is enabled, any grave that is `WEATHERED` or older (in this case, `FORGOTTEN`) can be robbed by other players.
+
+ 
 
 ## Server Settings
 
 These settings cannot be handled by the client and are only meant to be set by server administrators. I would recommend checking out the [Commands](https://github.com/ginsm/forgotten-graves/wiki/Commands) page as well. There are a few commands that will help you manage the server settings without the need for a server restart; and even entirely from within the game itself (if you have [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) installed on the client).
 
  
-
 ### Grave Robbing
 *JSON Name: `graveRobbing`*
 
@@ -188,7 +206,6 @@ These settings cannot be handled by the client and are only meant to be set by s
 > This toggles whether players can steal another player's grave.
 
  
-
 ### Stored Graves Amount
 *JSON Name: `storedGravesAmount`*
 
@@ -199,7 +216,6 @@ These settings cannot be handled by the client and are only meant to be set by s
 > This changes how many graves are backed up; when the amount of backed up graves exceed this amount, the oldest grave backup is removed from storage.
 
  
-
 ### Destructive Delete
 *JSON Name: `destructiveDeleteCommand`*
 
@@ -208,7 +224,6 @@ These settings cannot be handled by the client and are only meant to be set by s
 > This changes how the delete command operates. When set to `false`, you can delete a grave from storage without it being removed from the world. When set to `true` it will delete the grave from storage *and* from the world.
 
  
-
 ### OP Override Level
 *JSON Name: `OPOverrideLevel`*
 
@@ -223,7 +238,6 @@ These settings cannot be handled by the client and are only meant to be set by s
 > You can disable this completely by setting the value to `-1`.
 
  
-
 ### Client Options
 *JSON Name: `clientOptions`*
 
