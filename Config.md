@@ -72,30 +72,30 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 
  
 
-## Floating Settings
+## Sink Settings
 
-### Float in Air
-*JSON Name: `floatInAir`*
-
-*Default: `false`*
-
-> Determines whether a grave should float in the air or "sink" down to the first block below it that is not air.
-
- 
-### Float in Water
-*JSON Name: `floatInWater`*
-
-*Default: `false`*
-
-> Determines whether a grave should float in water or "sink" down to the first block below it that is not water.
-
- 
-### Float in Lava
-*JSON Name: `floatInLava`*
+### Sink in Air
+*JSON Name: `sinkInAir`*
 
 *Default: `true`*
 
-> Determines whether a grave should float in lava or "sink" down to the first block below it that is not lava.
+> Determines whether a grave should sink down to the first block that is not air.
+
+ 
+### Sink in Water
+*JSON Name: `sinkInWater`*
+
+*Default: `true`*
+
+> Determines whether a grave should sink down to the first block that is not water.
+
+ 
+### Sink in Lava
+*JSON Name: `sinkInLava`*
+
+*Default: `false`*
+
+> Determines whether a grave should sink down to the first block that is not lava.
 
  
 
