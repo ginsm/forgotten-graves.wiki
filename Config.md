@@ -48,7 +48,9 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 
  
 
-### XP Storage Type
+## Experience Settings
+
+### Storage Type
 *JSON Name: `expStorageType`*
 
 *Default: `ALL`*
@@ -57,18 +59,53 @@ This page covers the configuration options, their JSON name (used in `forgottegr
 > 
 > `ALL` - All experience levels and points will be stored.
 >
-> `DEFAULT` - The vanilla equation for dropping experience will be used.
+> `VANILLA` - The vanilla equation will be used to determine how much experience should be stored (`level * 7`).
 >
-> `CUSTOM` - This option will store all XP up until the set custom level (see [Max Custom XP Level](#max-custom-xp-level)).
+> `NONE` - No experience will be stored.
 
  
 
-### Max Custom XP Level
-*JSON Name: `maxCustomXPLevel`*
+### Percentage
+*JSON Name: `percentage`*
 
-*Default: `30`*
+*Default: `100`*
 
-> This represents the max level of experience that can be stored in a grave when [XP Storage Type](#xp-storage-type) is set to `STORE_CUSTOM_XP`.
+> This represents the percentage of experience that should be stored (it can range from 0-100); see Percentage Type.
+
+ 
+
+### Percentage Type
+*JSON Name: `percentageType`*
+
+*Default: `POINTS`*
+
+> The type of percentage that should be used. Currently there are two types: `LEVELS` and `POINTS`.
+>
+> `LEVELS`: This will multiply your level by the given percentage, i.e. if you're level 41.73 and have `percentage` set to `50` the grave will contain 20.86 levels.
+> 
+> `POINTS`: This will multiply the total amount of experience you have by the `percentage`, i.e. if you have `3475` experience and `percentage` set to `50`, the grave will contain `1738` experience.
+
+ 
+
+### Cap
+*JSON Name: `cap`*
+
+*Default: `-1`*
+
+> This represents the max amount of experience that can be stored in a grave; see Cap Type.
+
+ 
+
+### Cap Type
+*JSON Name: `LEVELS`*
+
+*Default: `-1`*
+
+> The type of cap that should be used. Currently there are two types: `LEVELS` and `POINTS`.
+>
+> `LEVELS`: The cap will affect levels, i.e. if the `cap` is set to `30` the grave will not store any higher than `30` levels.
+>
+> `POINTS`: The cap will affect points, i.e. if the `cap` is set to `100` the grave will not store any higher than `100` points.
 
  
 
