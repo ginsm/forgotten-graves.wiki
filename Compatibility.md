@@ -36,6 +36,9 @@ Inventorio should be compatible without the need to do anything on your end.
 ### Collector's Album
 You will need to disable the Persistence setting in Collector's Album's config in order for Forgotten Graves and Collector's Album to work together without issue.
 
+### Supplementaries
+Graves don't spawn if you're killed by Supplementaries' bombs. I'll try and fix this at a later time, but for now, you can change `Break Blocks` to `NONE` in `supplementaries-common.json` under the `tools` -> `bomb` section.
+
 
 
  
