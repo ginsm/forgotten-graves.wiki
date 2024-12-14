@@ -1,5 +1,7 @@
 This page covers the configuration options, their JSON name (used in `forgottegraves.json` and by the [Client Options](#client-options)), and their respective descriptions.
 
+**NOTE:** This page is out of date and will be updated later on (as of 12/13/2024). Some of the information might be incorrect (defaults), missing, or incomplete. If you have a question about the config please make a [new discussion](https://github.com/ginsm/forgotten-graves/discussions/new/choose), thank you!
+
 ## Main Settings
 
 ### Enable Graves
