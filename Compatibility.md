@@ -10,6 +10,7 @@ This page covers which mods are compatible with Forgotten Graves (and which aren
 
 ### Tweaks Necessary
 - [Collector's Album](#collectors-album)
+- [Open Parties And Claims](#open-parties-and-claims)
 - [Supplementaries](#supplementaries)
 
 ### Incompatible Mods
@@ -36,6 +37,13 @@ Inventorio should be compatible without the need to do anything on your end.
 
 ### Collector's Album
 You will need to disable the Persistence setting in Collector's Album's config in order for Forgotten Graves and Collector's Album to work together without issue.
+
+### Open Parties And Claims
+Inside of `openpartiesandclaims-server.toml` (found within your server's config folder) there is an option called `forcedBlockProtectionExceptionList`. If you set the option to the following it allows players to break/use graves inside claimed chunks:
+``` toml
+forcedBlockProtectionExceptionList = ["minecraft:crafting_table", "anything$forgottengraves:grave*", "break$forgottengraves:grave*"]
+```
+Another thing you can do is enable `disableInPvP` within Forgotten Graves' config so that items drop when a player is killed by another player (instead of creating a grave).
 
 ### Supplementaries
 Graves don't spawn if you're killed by Supplementaries' bombs. I'll try and fix this at a later time, but for now, you can change `Break Blocks` to `NONE` in `supplementaries-common.json` under the `tools` -> `bomb` section.
